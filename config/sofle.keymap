@@ -23,11 +23,11 @@
 / {
     combos {
         compatible = "zmk,combos";
-        // Both SPACE thumbs held = push-to-talk for Wispr Flow (bind F18 in its settings).
+        // Both SPACE thumbs held = push-to-talk for Wispr Flow (bind Ctrl+F18; it rejects lone keys).
         dictate {
             timeout-ms = <50>;
             key-positions = <54 55>;
-            bindings = <&kp F18>;
+            bindings = <&kp LC(F18)>;
         };
     };
 };
