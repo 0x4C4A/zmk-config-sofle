@@ -23,11 +23,11 @@
 / {
     combos {
         compatible = "zmk,combos";
-        // Both SPACE thumbs held = push-to-talk for Wispr Flow (bind Ctrl+F18; it rejects lone keys).
+        // Both SPACE thumbs held = push-to-talk for Wispr Flow (bind Ctrl+F19; it rejects lone keys. Not F13-F18: XKB maps them to XF86Tools/XF86Launch5-9).
         dictate {
             timeout-ms = <50>;
             key-positions = <54 55>;
-            bindings = <&kp LC(F18)>;
+            bindings = <&kp LC(F19)>;
         };
     };
 };
